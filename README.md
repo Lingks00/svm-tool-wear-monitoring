@@ -1,12 +1,12 @@
 <div align="center">
 
-# Tool Condition Monitoring with Support Vector Machines
+# Tool Condition Monitoring using Statistic Features-based Support Vector Machine Technique
 
 **Can a machine tell when a cutting tool is wearing out, just from the forces and power it already measures?**
 
 <img src="https://img.shields.io/badge/MATLAB-0076A8?style=flat" /> <img src="https://img.shields.io/badge/Machine%20Learning-7C3AED?style=flat" /> <img src="https://img.shields.io/badge/SVM-2563EB?style=flat" /> <img src="https://img.shields.io/badge/Orange-F97316?style=flat" /> <img src="https://img.shields.io/badge/Predictive%20Maintenance-059669?style=flat" />
 
-*Individual dissertation (2022) · BEng Mechatronic and Robotic Engineering · The University of Sheffield · by **Lau Ling Kei***
+*Individual research project (2022) · BEng Mechatronic and Robotic Engineering · The University of Sheffield · by **Lau Ling Kei***
 
 <img src="figures/svm/Feed%20Simulation/All%20Hyperplane%20Graphs%20SVM%20Feed%20pic.png" width="850" /><br/><sub>SVM decision boundaries for six cutting-tool designs</sub>
 
@@ -14,7 +14,7 @@
 
 ---
 
-A visual walkthrough of my final-year project: the problem, the pipeline, the experiments and what I found.
+A visual walkthrough of the project: the problem, the pipeline, the experiments and what I found.
 
 ## 1. The problem
 
@@ -112,4 +112,4 @@ Supervised by Prof. Z. Q. Lang, with help from his research group. Experimental 
 
 ## License
 
-© 2022 Lau Ling Kei. All rights reserved. Shared for portfolio viewing only; see [LICENSE](LICENSE). The full dissertation is available on request.
+© 2022 Lau Ling Kei. All rights reserved. Shared for portfolio viewing only; see [LICENSE](LICENSE). The full report is available on request.
