@@ -8,7 +8,12 @@
 
 *Individual research project (2022) · BEng Mechatronic and Robotic Engineering · The University of Sheffield · by **Lau Ling Kei***
 
-<img src="figures/svm/Feed%20Simulation/All%20Hyperplane%20Graphs%20SVM%20Feed%20pic.png" width="850" /><br/><sub>SVM decision boundaries for six cutting-tool designs</sub>
+<table>
+<tr>
+<td width="62%"><img src="figures/experimental-setup.jpg" alt="Experimental setup" /><br/><sub>Machining test set-up: sensors → data acquisition → PC (image: AMRC)</sub></td>
+<td width="38%"><img src="figures/spindle-holder-tool.jpg" alt="Spindle, holder and tool" /><br/><sub>Spindle, holder and cutting tool (image: AMRC)</sub></td>
+</tr>
+</table>
 
 </div>
 
@@ -61,6 +66,9 @@ Indirect signals from milling experiments at the University of Sheffield **AMRC*
 </table>
 
 ## 4. The experiments
+
+<img src="figures/svm/Feed%20Simulation/All%20Hyperplane%20Graphs%20SVM%20Feed%20pic.png" alt="SVM decision boundaries" width="850" />
+<br/><sub>SVM decision boundaries for the six cutting-tool designs (cutting-force features)</sub>
 
 | # | Question | How |
 |---|---|---|
